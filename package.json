@@ -1,0 +1,14 @@
+{
+  "name": "NovaLog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NoteBoolLm like product",
+  "scripts": {
+    "dev": "",
+    "build": "",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "prettier": "^3.9.6"
+  }
+}
