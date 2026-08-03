@@ -4,8 +4,6 @@
   "private": true,
   "description": "NoteBoolLm like product",
   "scripts": {
-    "dev": "",
-    "build": "",
     "format": "prettier --write ."
   },
   "dependencies": {

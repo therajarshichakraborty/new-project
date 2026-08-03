@@ -1,0 +1,23 @@
+{
+  "name": "server-of-novalog",
+  "version": "1.0.0",
+  "description": "something like notebooklm",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.ts",
+    "start":"",
+    "build":"tsc"
+  },
+  "author": "Rajarshi Chakraborty",
+  "license": "ISC",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.2",
+    "axios": "^1.19.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "winston": "^3.19.0",
+    "zod": "^4.4.3"
+  }
+}
